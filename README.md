@@ -4,8 +4,6 @@
 
 ![实际效果](docs/screenshot.png)
 
-*左侧灰色气泡为助手回复,右侧蓝色气泡为你的消息:*
-
 ![气泡布局示意](docs/preview.png)
 
 ![背景素材示例](docs/art.png)
